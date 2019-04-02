@@ -1,0 +1,9 @@
+4/2/19
+interviews around choate pond
+Notes - Yuriy
+more ducks
+more places to hang out/ study around it
+people want it cleaner/ nicer
+need newer facilities
+people dont interact with it
+more lights
